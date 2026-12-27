@@ -14,62 +14,9 @@ Hit me up if you have some interesting project I can contribute to.
 <img src="https://github-readme-stats.vercel.app/api?username=SuperCipher&show_icons=true&count_private=true" alt="SuperCipher" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuperCipher&langs_count=8&count_private=true&layout=compact&show_icons=true&hide=javascript,html,jupyter%20notebook" alt="SuperCipher" />
 
-# Portfolio 
-## (Public project):
-
-1. https://monet.market/
-
-Extend Ethereum first of it’s kind NFT multibid auction frontend application https://monet.market/ using Elm
-
-2. https://bitcoincashresearch.org/t/chip-2021-03-multiple-op-returns-for-bitcoin-cash/315
-
-https://github.com/ActorForth/bitcoincash-research/blob/master/OR_RETURNs_proposal.md
-
-Research and propose Bitcoin Cash
-
-3. https://cryptoknights.games/
-
-Create NFT
-
-4. https://github.com/ActorForth/SLPDB (Opensource)
-
-Extend Simple Ledger Protocol indexer SLPDB to work with Regtest address using Node.js
-
-5. https://blockchain-ads.com/web3-cookie/
-
-Web3 wallet integration using Metamask, WalletConnect, React, Ether.js https://github.com/ Blockchain-Ads/web3-cookie
-
-6. https://github.com/ActorForth/bch-devsuite (Opensource)
-
-Create Bitcoincash developer tools
-
-7. https://github.com/ActorForth/Auction-Protocol
-
-POC Defi protocol
-
 ## (Individual Public project):
-### Blockchain
 
-https://github.com/SuperCipher/hyperlink-cash
-
-https://github.com/SuperCipher/pubsub
-
-https://github.com/SuperCipher/trilemma-scale
-
-https://github.com/SuperCipher/nufhe-arithmatic-op
-
-### GraphQL
-https://github.com/SuperCipher/signup-dgraph-cloud
-
-### Rust
-https://github.com/SuperCipher/rust-algor
-
-### Elm
-https://github.com/SuperCipher/band-protocol-frontend-assignment
-
-### Data Science
-
-https://github.com/SuperCipher/DowPredictionMatlab
+sakurabloom.ai
 
 ## Connect with me:
 <p align="left">  
